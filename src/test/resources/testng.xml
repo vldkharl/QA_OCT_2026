@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Suite1" verbose="1">
+    <test name="Package 1">
+        <classes>
+            <class name="org.prog.session10.MyTestNG"/>
+        </classes>
+    </test>
+    <test name="Package 2">
+        <classes>
+            <class name="org.prog.session10.MyTestNG2"/>
+        </classes>
+    </test>
+    <test name="Package 3">
+        <classes>
+            <class name="org.prog.session10.MyTestNG3"/>
+        </classes>
+    </test>
+</suite>
